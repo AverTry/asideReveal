@@ -1,0 +1,289 @@
+:root {
+  /*? LIGHTSIDE OF LIGHT-DARK */
+  --front-gradient: linear-gradient(
+    180deg,
+    hsl(0, 0%, 90%) 0%,
+    hsl(0, 0%, 100%) 100%
+  );
+}
+@media (prefers-color-scheme: dark) {
+  /*? DARKSIDE OF LIGHT-DARK */
+  :root {
+    --front-gradient: linear-gradient(
+      180deg,
+      hsl(0, 0%, 25%) 0%,
+      hsl(0, 0%, 15%) 100%
+    );
+  }
+}
+
+:root {
+  /*? temp Nuevo */
+  /* --main-dark: #25272a;
+  --neu-dark: #090a0c;
+  --neu-light: #252a30;
+  --back-gradient: linear-gradient(
+    180deg,
+    rgba(62, 67, 76, 1) 0%,
+    rgba(30, 32, 36, 1) 100%
+  );
+
+  --header-button-wrapper-gradient: linear-gradient(
+    135deg,
+    rgba(43, 47, 52, 1) 0%,
+    rgba(49, 56, 61, 1) 100%
+  );
+  --header-button-wrapper-neu-shadows: 0.2vw 0.2vw 0.7vw #16191b,
+    -0.2vw -0.2vw 0.7vw #4c575f;
+  --header-pressed-wrapper-gradient: linear-gradient(
+    135deg,
+    rgba(218, 77, 12, 1) 0%,
+    rgba(180, 54, 19, 1) 100%
+  );
+  --header-normal-button-front-gradient: linear-gradient(
+    135deg,
+    rgba(46, 52, 57, 1) 0%,
+    rgba(27, 30, 34, 1) 100%
+  );
+  --header-pressed-button-front-gradient: linear-gradient(
+    135deg,
+    rgba(222, 57, 19, 1) 0%,
+    rgba(234, 81, 14, 1) 100%
+  );
+  --header-pressed-button-inset-shadows: inset 0.75vw 0.75vw 0.75vw
+    rgba(0, 0, 0, 0.3);
+  --main-cover-wrapper-gradient: linear-gradient(
+    135deg,
+    rgba(31, 36, 40, 1) 0%,
+    rgba(22, 23, 25, 1) 100%
+  );
+  --main-cover-neu-shadows: 0.5vw 0.5vw 0.5vw #1a1e20,
+    -0.5vw -0.5vw 0.75vw #363e44;
+  --slider-track-gradient: linear-gradient(
+    90deg,
+    rgba(217, 61, 7, 1) 0%,
+    rgba(147, 113, 20, 1) 100%
+  );
+  --controls-normal-button-wrapper-gradient: linear-gradient(
+    135deg,
+    rgba(32, 37, 41, 1) 0%,
+    rgba(22, 24, 25, 1) 100%
+  );
+  --controls-button-wrapper-neu-shadows: 0.2vw 0.2vw 0.5vw #16191b,
+    -0.2vw -0.2vw 0.5vw #363e44;
+  --controls-normal-button-front-gradient: linear-gradient(
+    135deg,
+    rgba(40, 43, 48, 1) 0%,
+    rgba(29, 32, 35, 1) 100%
+  );
+  --controls-normal-button-inset-shadows: inset 0 0 0.3vw
+    rgba(255, 255, 255, 0.1);
+  --controls-pressed-button-wrapper-gradient: linear-gradient(
+    135deg,
+    rgba(214, 78, 12, 1) 0%,
+    rgba(166, 47, 19, 1) 100%
+  );
+  --controls-pressed-button-front-gradient: linear-gradient(
+    135deg,
+    rgba(183, 29, 16, 1) 0%,
+    rgba(236, 86, 12, 1) 100%
+  );
+  --controls-pressed-button-inset-shadows: inset 0.75vw 0.75vw 0.75vw
+    rgba(0, 0, 0, 0.2);
+  --main-icon-text-color: rgba(255, 255, 255, 0.5); */
+}
+
+:root {
+  /*? FONTS */
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    text-wrap: balence;
+  }
+
+  p,
+  li,
+  figcaption {
+    text-wrap: pretty;
+    max-width: 65ch;
+  }
+
+  header,
+  footer,
+  main,
+  section,
+  article {
+    container-type: inline-size;
+  }
+}
+
+:root {
+  /*? MY CUSTOM */
+  color-scheme: light dark;
+  background-color: var(--background-color);
+  color: var(--text-color);
+
+  --navHeight: 3rem;
+  --navWidthSB: 90vw;
+  --contentContainer: clamp(285px, 90%, 800px);
+  --text-color: light-dark(#222, #ccc);
+  --background-color: light-dark(#ddd, #222);
+  --bk-side-color: light-dark(#ccc, #494949);
+  --bk-button-color: light-dark(#bbb, #333);
+}
+
+body {
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+h1,
+h4 {
+  text-align: center;
+}
+
+input,
+select,
+button {
+  border-radius: 8px;
+  border: 1px solid black;
+  padding: 0.5em 0.5em;
+  margin: 1px;
+  font-size: 0.7em;
+  font-weight: 700;
+  font-family: inherit;
+  background-color: var(--bk-side-color);
+  color: var(--text-color);
+  transition: border-color 0.25s;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
+  outline: none;
+}
+
+button:active {
+  background: var(--header-pressed-button-front-gradient);
+  box-shadow: var(--header-pressed-button-inset-shadows);
+  transition: all 0.1s ease;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+.selections {
+  padding: 2rem;
+  margin: auto, 0;
+}
+
+.main-wrapper {
+  position: relative;
+  inset: 0;
+  overflow: hidden;
+}
+
+.Main-Content {
+  transform: translateX(0%); /* Tx from 0% to 90%(leftSB) or -90%(rightSB) */
+  transition: transform 0.7s;
+  background-color: var(--background-color);
+  box-shadow: 6px 0 4px -4px #222, -6px 0 4px -4px #222;
+  margin: 0;
+  padding: 0;
+}
+
+.scroller {
+  margin-top: var(--navHeight);
+  overflow-y: scroll;
+}
+
+.scroll_Win {
+  /* scrollbar-gutter: stable both-edges; */
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+
+  &:hover {
+    scrollbar-color: rgb(87, 87, 87) transparent;
+  }
+
+  &:not(:hover)::-webkit-scrollbar-thumb {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: 5px;
+    transition: background 0.3s;
+    background: rgba(0, 0, 0, 0.75);
+  }
+}
+
+aside nav {
+  display: flex;
+  flex-direction: row;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+aside nav content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.Sidebar-Left,
+.Sidebar-Right {
+  display: flex;
+  position: absolute;
+  z-index: -1;
+  opacity: 0;
+  height: 100%;
+  width: 100%;
+  background-color: var(--bk-side-color);
+  transition: z-index 0.7s 0.7s, transform 0.7s, opacity 0.7s;
+  box-shadow: inset 6px -6px 4px -4px #222, inset -6px 6px 4px -4px #222;
+  overflow: hidden;
+}
+.Sidebar-Left {
+  transform: translateX(-33%); /* 0% at left of screen - Tx -33 to 0% */
+}
+.Sidebar-Right {
+  transform: translateX(43%); /* 10% from left of screen - Tx 43% to 10% */
+}
+
+/*  Menu Slide Triggers */
+.Sidebar-Left.LeftTrigger {
+  transition-delay: 0ms;
+  transform: translateX(0%);
+  z-index: 0;
+  opacity: 1;
+}
+.Main-Content.LeftTrigger {
+  transform: translateX(90%);
+}
+.Sidebar-Right.RightTrigger {
+  transition-delay: 0ms;
+  transform: translateX(10%);
+  z-index: 0;
+  opacity: 1;
+}
+.Main-Content.RightTrigger {
+  transform: translateX(-90%);
+}
